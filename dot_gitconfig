@@ -15,7 +15,6 @@
   email = "Dilawar.Singh@progress.com"
 [merge]
   tool = nvimdiff
-  conflictStyle = zdiff3
 [diff]
   tool = nvimdiff
 [alias]
