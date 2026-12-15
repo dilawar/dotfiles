@@ -1,51 +1,53 @@
-[branch]
-    sort = -committerdate
-[tag]
-    sort = version:refname
-[init]
-    defaultBranch = main
-[user]
-    name = Dilawar Singh
-    email = "Dilawar.Singh@progress.com"
 [core]
   fsmonitor = true
   untrackedCache = true
+  pager = delta
+[interactive]
+  diffFilter = delta --color-only
+[branch]
+  sort = -committerdate
+[tag]
+  sort = version:refname
+[init]
+  defaultBranch = main
+[user]
+  name = Dilawar Singh
+  email = "Dilawar.Singh@progress.com"
 [merge]
-   tool = nvimdiff
+  tool = nvimdiff
+  conflictStyle = zdiff3
 [diff]
-   tool = nvimdiff
+  tool = nvimdiff
 [alias]
-    lol = log --all --decorate --oneline --graph
-    lg1 = log --graph --abbrev-commit --decorate --all
-    lg = !"git lg1"
-    tree = log --graph --oneline --decorate --all
-    commit = commit -s
+  lol = log --all --decorate --oneline --graph
+  lg1 = log --graph --abbrev-commit --decorate --all
+  lg = !"git lg1"
+  tree = log --graph --oneline --decorate --all
+  commit = commit -s
 [pull]
-    rebase = true
+   rebase = true
 [push]
-    default = simple
-    autoSetupRemote = true
-    followTags = true
+  default = simple
+  autoSetupRemote = true
+  followTags = true
 	useForceIfIncludes = true
 [fetch]
-    prune = true
-    pruneTags = true
-    all = false
-
+  prune = true
+  pruneTags = true
+  all = false
 [credential "https://gitlab.dognosis.link"]
 	helper = !glab auth git-credential
-
 [help]
-    autocorrect = prompt
+  autocorrect = prompt
 [commit]
-   verbose = true
+  verbose = true
 [rerere]
 	enabled = true
   autoupdate = true
 [rebase]
-    autoSquash = true
-    autoStash = true
-    updateRefs = true
+  autoSquash = true
+  autoStash = true
+  updateRefs = true
 [checkout]
 	defaultRemote = origin
 [grep]
